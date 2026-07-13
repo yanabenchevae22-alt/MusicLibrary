@@ -1,0 +1,11 @@
+/Users/qnabencheva/Projects/MusicLibrary/src/Core/MusicLibrary.Domain/bin/Debug/net9.0/MusicLibrary.deps.json
+/Users/qnabencheva/Projects/MusicLibrary/src/Core/MusicLibrary.Domain/bin/Debug/net9.0/MusicLibrary.dll
+/Users/qnabencheva/Projects/MusicLibrary/src/Core/MusicLibrary.Domain/bin/Debug/net9.0/MusicLibrary.pdb
+/Users/qnabencheva/Projects/MusicLibrary/src/Core/MusicLibrary.Domain/obj/Debug/net9.0/MusicLibrary.GeneratedMSBuildEditorConfig.editorconfig
+/Users/qnabencheva/Projects/MusicLibrary/src/Core/MusicLibrary.Domain/obj/Debug/net9.0/MusicLibrary.AssemblyInfoInputs.cache
+/Users/qnabencheva/Projects/MusicLibrary/src/Core/MusicLibrary.Domain/obj/Debug/net9.0/MusicLibrary.AssemblyInfo.cs
+/Users/qnabencheva/Projects/MusicLibrary/src/Core/MusicLibrary.Domain/obj/Debug/net9.0/MusicLibrary.csproj.CoreCompileInputs.cache
+/Users/qnabencheva/Projects/MusicLibrary/src/Core/MusicLibrary.Domain/obj/Debug/net9.0/MusicLibrary.dll
+/Users/qnabencheva/Projects/MusicLibrary/src/Core/MusicLibrary.Domain/obj/Debug/net9.0/refint/MusicLibrary.dll
+/Users/qnabencheva/Projects/MusicLibrary/src/Core/MusicLibrary.Domain/obj/Debug/net9.0/MusicLibrary.pdb
+/Users/qnabencheva/Projects/MusicLibrary/src/Core/MusicLibrary.Domain/obj/Debug/net9.0/ref/MusicLibrary.dll

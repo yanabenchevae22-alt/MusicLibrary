@@ -1,0 +1,17 @@
+/Users/qnabencheva/Projects/MusicLibrary/src/Infrastructure/MusicLibrary.Infrastructure/bin/Debug/net9.0/MusicLibrary.Infrastructure.deps.json
+/Users/qnabencheva/Projects/MusicLibrary/src/Infrastructure/MusicLibrary.Infrastructure/bin/Debug/net9.0/MusicLibrary.Infrastructure.dll
+/Users/qnabencheva/Projects/MusicLibrary/src/Infrastructure/MusicLibrary.Infrastructure/bin/Debug/net9.0/MusicLibrary.Infrastructure.pdb
+/Users/qnabencheva/Projects/MusicLibrary/src/Infrastructure/MusicLibrary.Infrastructure/bin/Debug/net9.0/MusicLibrary.Application.dll
+/Users/qnabencheva/Projects/MusicLibrary/src/Infrastructure/MusicLibrary.Infrastructure/bin/Debug/net9.0/MusicLibrary.dll
+/Users/qnabencheva/Projects/MusicLibrary/src/Infrastructure/MusicLibrary.Infrastructure/bin/Debug/net9.0/MusicLibrary.Application.pdb
+/Users/qnabencheva/Projects/MusicLibrary/src/Infrastructure/MusicLibrary.Infrastructure/bin/Debug/net9.0/MusicLibrary.pdb
+/Users/qnabencheva/Projects/MusicLibrary/src/Infrastructure/MusicLibrary.Infrastructure/obj/Debug/net9.0/MusicLibrary.Infrastructure.csproj.AssemblyReference.cache
+/Users/qnabencheva/Projects/MusicLibrary/src/Infrastructure/MusicLibrary.Infrastructure/obj/Debug/net9.0/MusicLibrary.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/qnabencheva/Projects/MusicLibrary/src/Infrastructure/MusicLibrary.Infrastructure/obj/Debug/net9.0/MusicLibrary.Infrastructure.AssemblyInfoInputs.cache
+/Users/qnabencheva/Projects/MusicLibrary/src/Infrastructure/MusicLibrary.Infrastructure/obj/Debug/net9.0/MusicLibrary.Infrastructure.AssemblyInfo.cs
+/Users/qnabencheva/Projects/MusicLibrary/src/Infrastructure/MusicLibrary.Infrastructure/obj/Debug/net9.0/MusicLibrary.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/qnabencheva/Projects/MusicLibrary/src/Infrastructure/MusicLibrary.Infrastructure/obj/Debug/net9.0/MusicLib.2B64A7C8.Up2Date
+/Users/qnabencheva/Projects/MusicLibrary/src/Infrastructure/MusicLibrary.Infrastructure/obj/Debug/net9.0/MusicLibrary.Infrastructure.dll
+/Users/qnabencheva/Projects/MusicLibrary/src/Infrastructure/MusicLibrary.Infrastructure/obj/Debug/net9.0/refint/MusicLibrary.Infrastructure.dll
+/Users/qnabencheva/Projects/MusicLibrary/src/Infrastructure/MusicLibrary.Infrastructure/obj/Debug/net9.0/MusicLibrary.Infrastructure.pdb
+/Users/qnabencheva/Projects/MusicLibrary/src/Infrastructure/MusicLibrary.Infrastructure/obj/Debug/net9.0/ref/MusicLibrary.Infrastructure.dll
